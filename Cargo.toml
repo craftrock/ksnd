@@ -1,0 +1,11 @@
+[package]
+name = "ksnd"
+version = "0.1.0"
+edition = "2024"
+description = "Low-latency keyboard sound daemon for Linux/Wayland"
+
+[dependencies]
+evdev = "0.12"
+rodio = { version = "0.21", default-features = false, features = ["wav", "playback"] }
+cpal = "0.16"
+anyhow = "1.0"
